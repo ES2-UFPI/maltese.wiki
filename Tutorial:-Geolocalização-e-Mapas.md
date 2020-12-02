@@ -52,3 +52,14 @@ A implementação real do mapa depende da plataforma. No Android, deve-se usar o
 No iOS, pode-se escolher entre o Google Maps ou o [Apple Maps (nativo)](https://developer.apple.com/documentation/mapkit/). 
 
 Ao usar o Google Maps no iOS, você também precisa obter uma [chave de API para o iOS SDK](https://developers.google.com/maps/documentation/ios-sdk/get-api-key) e inclua a biblioteca do Google Maps em sua construção. O Apple Maps já está pronto para uso e, portanto, é mais simples de se usar, mesmo que se perca alguns recursos suportados pelo backend do Google Maps.
+
+Para começar a utilizar a biblioteca, basta importar a classe do `react-native-maps`.
+
+```js
+import MapView from 'react-native-maps';
+```
+or
+
+```js
+var MapView = require('react-native-maps');
+```
