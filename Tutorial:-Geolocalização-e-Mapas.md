@@ -12,7 +12,7 @@ Como desenvolvemos em React Native, utilizamos uma [API para React Native de geo
 yarn add @react-native-community/geolocation
 ```
 
-Automaticamente, o ecossistema do `React Native >0.60` faz o processo de autolinking, evitando que o desenvolvedor tenha que adicionar as dependências da biblioteca no Gradle (Android) ou no manifest do IOS.
+Automaticamente, o ecossistema do `React Native >0.60` faz o processo de autolinking, evitando que o desenvolvedor tenha que adicionar as dependências da biblioteca no Gradle (Android) ou no projeto do XCode (iOS).
 
 
 ## Mapas
