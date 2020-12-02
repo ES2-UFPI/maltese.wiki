@@ -63,3 +63,135 @@ or
 ```js
 var MapView = require('react-native-maps');
 ```
+
+### Renderizando um mapa em uma região inicial específica
+```jsx
+  <MapView
+    initialRegion={{
+      latitude: 37.78825,
+      longitude: -122.4324,
+      latitudeDelta: 0.0922,
+      longitudeDelta: 0.0421,
+    }}
+  />
+```
+
+### Utilizando o MapView, enquanto se controla o componente com um estado
+
+```jsx
+getInitialState() {
+  return {
+    region: {
+      latitude: 37.78825,
+      longitude: -122.4324,
+      latitudeDelta: 0.0922,
+      longitudeDelta: 0.0421,
+    },
+  };
+}
+
+onRegionChange(region) {
+  this.setState({ region });
+}
+
+render() {
+  return (
+    <MapView
+      region={this.state.region}
+      onRegionChange={this.onRegionChange}
+    />
+  );
+}
+```
+
+### Renderizando uma lista de marcadores dentro do mapa
+
+```jsx
+import { Marker } from 'react-native-maps';
+
+<MapView
+  region={this.state.region}
+  onRegionChange={this.onRegionChange}
+>
+  {this.state.markers.map((marker, index) => (
+    <Marker
+      key={index}
+      coordinate={marker.latlng}
+      title={marker.title}
+      description={marker.description}
+    />
+  ))}
+</MapView>
+```
+
+### Renderizando um marcador customizado
+
+```jsx
+<Marker coordinate={marker.latlng}>
+  <MyCustomMarkerView {...marker} />
+</Marker>
+```
+
+### Rendering a Marker with a custom image
+
+```jsx
+<Marker
+  coordinate={marker.latlng}
+  image={require('../assets/pin.png')}
+/>
+```
+
+### Renderizando um marcador com callouts (chamadas) específicas
+
+```jsx
+import { Callout } from 'react-native-maps';
+
+<Marker coordinate={marker.latlng}>
+  <MyCustomMarkerView {...marker} />
+  <Callout>
+    <MyCustomCalloutView {...marker} />
+  </Callout>
+</Marker>
+```
+
+### Criando ou definindo marcadores arrastáveis
+
+```jsx
+<MapView initialRegion={...}>
+  <Marker draggable
+    coordinate={this.state.x}
+    onDragEnd={(e) => this.setState({ x: e.nativeEvent.coordinate })}
+  />
+</MapView>
+```
+
+### Utilizando Tile Overlay
+
+#### Tile Overlay com um servidor de Tiles
+
+```jsx
+import { UrlTile } from 'react-native-maps';
+
+<MapView
+  region={this.state.region}
+  onRegionChange={this.onRegionChange}
+>
+  <UrlTile
+    /**
+     * The url template of the tile server. The patterns {x} {y} {z} will be replaced at runtime
+     * For example, http://c.tile.openstreetmap.org/{z}/{x}/{y}.png
+     */
+    urlTemplate={this.state.urlTemplate}
+    /**
+     * The maximum zoom level for this tile overlay. Corresponds to the maximum Z setting in
+     * MKTileOverlay. iOS only.
+     */
+    maximumZ={19}
+    /**
+     * flipY allows tiles with inverted y coordinates (origin at bottom left of map)
+     * to be used. Its default value is false.
+     */
+    flipY={false}
+  />
+</MapView>
+```
