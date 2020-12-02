@@ -7,6 +7,13 @@ mas é possível utilizar em **Desktop** utilizando **Flutter/Electron** e em **
 
 ## Introdução
 
+Crie um projeto.
+
+```bash
+npx create-react-app <project-name>
+```
+
+O projeto irá dispor do Hello, World!
 
 
 ## Referências e leituras recomendadas
