@@ -6,5 +6,5 @@ O sistema é utilizado para detectar a posição do usuário no planeta (latitud
 
 ## Mapas
 
-O sistema de mapas é utilizado para mostrar rotas, locais e destaques via planificação.
+O sistema de mapas é utilizado para mostrar rotas, locais e destaques via projeção plana.
 
