@@ -14,6 +14,18 @@ yarn add @react-native-community/geolocation
 
 Automaticamente, o ecossistema do `React Native >0.60` faz o processo de autolinking, evitando que o desenvolvedor tenha que adicionar as dependências da biblioteca no Gradle (Android) ou no projeto do XCode (iOS).
 
+O processo de criação de componentes é bem parecido com o do React Native, utilizando componentes funcionais e de classe para a criação de novos elementos.
+
+Adicione as permissões de localização para o respectivo tipo de dispositivo (iOS ou Android), modificando o manifest da plataforma específica.
+
+A seguir, no React Native, basta importar a biblioteca que provê a chamada das funcionalidades de GPS e pronto! Utilize-a do jeito que preferir.
+
+```js
+import Geolocation from '@react-native-community/geolocation';
+
+Geolocation.getCurrentPosition(info => console.log(info));
+```
+
 
 ## Mapas
 
