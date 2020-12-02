@@ -47,8 +47,8 @@ yarn add react-native-maps -E
 
 A biblioteca vem com código nativo da plataforma que precisa ser compilado junto com React Native.
 
-A implementação real do mapa depende da plataforma. No Android, deve-se usar o [Google Maps] (https://developers.google.com/maps/documentation/), que por sua vez, requer que você obtenha uma [chave de API para o Android SDK] (https://developers.google.com/maps/documentation/android-sdk/signup).
+A implementação real do mapa depende da plataforma. No Android, deve-se usar o [Google Maps](https://developers.google.com/maps/documentation/), que por sua vez, requer que você obtenha uma [chave de API para o Android SDK](https://developers.google.com/maps/documentation/android-sdk/signup).
 
-No iOS, pode-se escolher entre o Google Maps ou o [Apple Maps (nativo)] (https://developer.apple.com/documentation/mapkit/). 
+No iOS, pode-se escolher entre o Google Maps ou o [Apple Maps (nativo)](https://developer.apple.com/documentation/mapkit/). 
 
-Ao usar o Google Maps no iOS, você também precisa obter uma [chave de API para o iOS SDK] (https://developers.google.com/maps/documentation/ios-sdk/get-api-key) e inclua a biblioteca do Google Maps em sua construção. O Apple Maps já está pronto para uso e, portanto, é mais simples de se usar, mesmo que se perca alguns recursos suportados pelo backend do Google Maps.
+Ao usar o Google Maps no iOS, você também precisa obter uma [chave de API para o iOS SDK](https://developers.google.com/maps/documentation/ios-sdk/get-api-key) e inclua a biblioteca do Google Maps em sua construção. O Apple Maps já está pronto para uso e, portanto, é mais simples de se usar, mesmo que se perca alguns recursos suportados pelo backend do Google Maps.
