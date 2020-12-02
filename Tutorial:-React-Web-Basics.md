@@ -1,1 +1,14 @@
-To-do
+# React
+
+O [React é uma framework de desenvolvimento de interfaces gráficas](https://reactjs.org/) utilizada na construção de aplicativos desktop, web e mobile.
+
+Por ser uma **framework JavaScript**, normalmente é bastante aplicada em ambientes de desenvolvimento **Web**,
+mas é possível utilizar em **Desktop** utilizando **Flutter/Electron** e em **Mobile** através do **React Native**.
+
+## Introdução
+
+
+
+## Referências e leituras recomendadas
+
+[React: A JavaScript library for building user interfaces](https://reactjs.org/)
