@@ -8,7 +8,7 @@ A tecnologia utilizada é possível apenas em dispositivos mobile, pois eles dis
 
 Como desenvolvemos em React Native, utilizamos uma [API para React Native de geoposicionamento](https://github.com/react-native-geolocation/react-native-geolocation), que pode ser adicionada ao projeto utilizando o **Yarn** ou **NPM**.
 
-```js
+```bash
 yarn add @react-native-community/geolocation
 ```
 
