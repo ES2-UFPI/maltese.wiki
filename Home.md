@@ -14,5 +14,6 @@ Seja bem-vindo a Wiki do Maltese!
 
 ## Vídeos:
 - [Geolocalização e Mapas no React Native](https://www.youtube.com/channel/UCvoQ0NEOIXW2tSuG4NKDxvQ/videos?view_as=subscriber)
+- [App consumindo um script do Servidor](https://youtu.be/WTcf9L-U3MI)
 - [API NodeJS - CRUD com Express e MongoDb](https://youtu.be/nSKh0_9xjtk)
-- [Link example (fake link)](https://youtu.be/nSKh0_9xjtk)
+- [React Native consumindo API e salvando localmente](https://youtu.be/O_IkOr1V98g)
