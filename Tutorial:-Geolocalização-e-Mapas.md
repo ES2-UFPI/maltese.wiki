@@ -31,3 +31,18 @@ Geolocation.getCurrentPosition(info => console.log(info));
 
 O sistema de mapas é utilizado para mostrar rotas, locais e destaques via projeção plana.
 
+O componente utilizado em React Native é o `react-native-maps`, que [pode ser encontrado aqui](https://www.npmjs.com/package/react-native-maps).
+
+Você pode instalar a biblioteca pelo NPM:
+
+```sh
+npm install react-native-maps --save-exact
+```
+
+ou
+
+```sh
+yarn add react-native-maps -E
+```
+
+
