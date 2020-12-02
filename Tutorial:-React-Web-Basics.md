@@ -15,7 +15,9 @@ npx create-react-app <project-name>
 
 O projeto irá dispor do clássico `Hello, World!`, localizado no App.js.
 
-## Exemplo de Componente
+## Componentes
+
+Cada elemento no React é construído em forma de componentes, que podem ser reaproveitados ao decorrer do programa.
 
 ## Componente de Classe
 
