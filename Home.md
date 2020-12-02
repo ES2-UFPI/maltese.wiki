@@ -2,11 +2,11 @@ Seja bem-vindo a Wiki do Maltese!
 
 # Tutoriais
 
-## Em Texto:
+## Artigos:
 - [Geolocalização e Mapas para Mobile](https://github.com/ES2-UFPI/maltese/wiki/Tutorial:-Geolocaliza%C3%A7%C3%A3o-e-Mapas)
 - [Básicos de Node.js](https://github.com/ES2-UFPI/maltese/wiki/Tutorial:-Node.js-Basics)
 - [Básicos de React Native](https://github.com/ES2-UFPI/maltese/wiki/Tutorial:-React-Native-Basics)
 - [Básicos de React Web](https://github.com/ES2-UFPI/maltese/wiki/Tutorial:-React-Web-Basics)
 
-## Em Vídeo:
-- [Glub?]()
+## Vídeos:
+- [Link example](https://somelink.here/)
