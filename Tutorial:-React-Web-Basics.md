@@ -36,6 +36,17 @@ class ShoppingList extends React.Component {
 }
 ```
 
+### Componente de Função
+```js
+function Square(props) {
+  return (
+    <button className="square" onClick={props.onClick}>
+      {props.value}
+    </button>
+  );
+}
+```
+
 
 ## Referências e leituras recomendadas
 
