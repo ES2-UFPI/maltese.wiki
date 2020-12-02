@@ -9,4 +9,4 @@ Seja bem-vindo a Wiki do Maltese!
 - [Básicos de React Web](https://github.com/ES2-UFPI/maltese/wiki/Tutorial:-React-Web-Basics)
 
 ## Vídeos:
-- [Link example](https://somelink.here/)
+- [Link example (stub link)](https://somelink.here/)
