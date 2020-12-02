@@ -15,6 +15,28 @@ npx create-react-app <project-name>
 
 O projeto irá dispor do clássico `Hello, World!`, localizado no App.js.
 
+## Exemplo de Componente
+
+## Componente de Classe
+
+```js
+class ShoppingList extends React.Component {
+  render() {
+    return (
+      <div className="shopping-list">
+        <h1>Shopping List for {this.props.name}</h1>
+        <ul>
+          <li>Instagram</li>
+          <li>WhatsApp</li>
+          <li>Oculus</li>
+        </ul>
+      </div>
+    );
+  }
+}
+```
+
+
 ## Referências e leituras recomendadas
 
 [React: A JavaScript library for building user interfaces](https://reactjs.org/)
