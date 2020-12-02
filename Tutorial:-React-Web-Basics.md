@@ -53,6 +53,12 @@ function Square(props) {
 }
 ```
 
+## Executando o projeto
+
+Basta executar `npm install` e depois `npm start`, caso você tenha utilizado o NPM.
+Basta executar `yarn install` e depois `yarn start`, caso você tenha utilizado o Yarn.
+
+Os dois sistemas de dependências cuidarão de baixar e instalar os pacotes necessário para executar a aplicação.
 
 ## Referências e leituras recomendadas
 
