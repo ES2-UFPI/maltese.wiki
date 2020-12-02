@@ -10,4 +10,5 @@ Seja bem-vindo a Wiki do Maltese!
 
 ## Vídeos:
 - [Geolocalização e Mapas no React Native](https://www.youtube.com/channel/UCvoQ0NEOIXW2tSuG4NKDxvQ/videos?view_as=subscriber)
-- [Link example (fake link)](https://somelink.here/)
+- [API NodeJS - CRUD com Express e MongoDb](https://youtu.be/nSKh0_9xjtk)
+- [Link example (fake link)](https://youtu.be/nSKh0_9xjtk)
