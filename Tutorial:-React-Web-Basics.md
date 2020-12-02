@@ -7,13 +7,13 @@ mas é possível utilizar em **Desktop** utilizando **Flutter/Electron** e em **
 
 ## Introdução
 
-Crie um projeto.
+Crie um projeto pelo **NPX**.
 
 ```bash
 npx create-react-app <project-name>
 ```
 
-O projeto irá dispor do Hello, World!
+O projeto irá dispor do clássico `"Hello, World!"`.
 
 
 ## Referências e leituras recomendadas
