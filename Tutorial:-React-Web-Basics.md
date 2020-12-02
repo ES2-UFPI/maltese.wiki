@@ -13,7 +13,9 @@ Crie um projeto pelo **NPX**.
 npx create-react-app <project-name>
 ```
 
-O projeto irá dispor do clássico `"Hello, World!"`.
+O projeto irá dispor do clássico `Hello, World!`, localizado no App.js.
+
+O processo de criação de componentes é bem parecido com o do React Native, utilizando componentes funcionais e de classe para a criação de novos elementos.
 
 
 ## Referências e leituras recomendadas
