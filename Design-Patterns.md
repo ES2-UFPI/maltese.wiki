@@ -4,9 +4,13 @@
 
 ## Abstract Factory
 
+Cria-se uma classe responsável para criar determinados tipos de objetos (de maneira abstrata, referenciados interfaces).
+Essa classe responsável possui alguns métodos que controlam o processo de criação de objetos, padronizando o mesmo.
+
 ## Factory
 
-
+Cria-se uma classe responsável para criar determinados tipos de objetos.
+Essa classe responsável possui alguns métodos que controlam o processo de criação de objetos, padronizando o mesmo.
 
 ## Chain of Responsability
 
