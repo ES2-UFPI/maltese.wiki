@@ -10,7 +10,7 @@ A camada cliente é responsável por interagir com a API do Maltese e realizar a
 
 A camada lógica é responsável por executar todos os processos necessários para atender a camada do cliente.
 
-A camada de Banco de Dados é responsável por gerenciar o sistema de Banco de Dados.
+A camada de Banco de Dados guarda as informações do sistema.
 
 ## Detalhamento dos módulos
 
