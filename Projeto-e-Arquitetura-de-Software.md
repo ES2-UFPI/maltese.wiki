@@ -59,4 +59,10 @@ Faz parte do conteúdo: itens de lojas, lojas, entregadores e qualquer outro ite
 O motor de rastreamento é responsável por receber e enviar informações de **geolocalização** e **estado dos pedidos**.
 É isolado a parte também para permitir o processamento em outro local, servidor ou serviço.
 
+### Database Engine (Motor de Banco de Dados)
+
+O motor de Banco de Dados é responsável por armazenar os dados da aplicação no Banco de Dados.
+Ele comunica-se com a camada de dados, e realiza os devidos procedimentos especificados pelo desenvolvedor, como *logging* ou *replicação*.
+A utilização de um motor permite o controle do fluxo de transferência.
+
 ## Diagrama de implantação
