@@ -53,4 +53,8 @@ O Motor de Conteúdo é outro sistema voltado para manipulação do conteúdo.
 É também é isolado da API para gerar uma caixa-preta, permitindo a distribuição desse conteúdo para uma rede distribuída ou para processamento em nuvem.
 Ele serve para realizar processos de ordenação do conteúdo, baseado em preferências de usuário ou disponibilidade desse.
 
+### Tracking Engine (Motor de Rastreamento)
+
+O motor de rastreamento é responsável por receber informações de **geolocalização** e **estado dos pedidos**.
+
 ## Diagrama de implantação
