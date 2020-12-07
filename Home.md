@@ -6,13 +6,13 @@ Seja bem-vindo a Wiki do Maltese!
 
 # Tutoriais
 
-## Artigos:
+## Artigos
 - [Geolocalização e Mapas para Mobile](https://github.com/ES2-UFPI/maltese/wiki/Tutorial:-Geolocaliza%C3%A7%C3%A3o-e-Mapas)
 - [Básicos de Node.js](https://github.com/ES2-UFPI/maltese/wiki/Tutorial:-Node.js-Basics)
 - [Básicos de React Native](https://github.com/ES2-UFPI/maltese/wiki/Tutorial:-React-Native-Basics)
 - [Básicos de React Web](https://github.com/ES2-UFPI/maltese/wiki/Tutorial:-React-Web-Basics)
 
-## Vídeos:
+## Vídeos
 - [App consumindo um script do Servidor](https://youtu.be/WTcf9L-U3MI)
 - [API NodeJS - CRUD com Express e MongoDb](https://youtu.be/nSKh0_9xjtk)
 - [React Native consumindo API e salvando localmente](https://youtu.be/O_IkOr1V98g)
