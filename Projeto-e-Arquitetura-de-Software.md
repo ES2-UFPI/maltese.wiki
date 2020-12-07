@@ -55,6 +55,6 @@ Ele serve para realizar processos de ordenação do conteúdo, baseado em prefer
 
 ### Tracking Engine (Motor de Rastreamento)
 
-O motor de rastreamento é responsável por receber informações de **geolocalização** e **estado dos pedidos**.
+O motor de rastreamento é responsável por receber e enviar informações de **geolocalização** e **estado dos pedidos**.
 
 ## Diagrama de implantação
