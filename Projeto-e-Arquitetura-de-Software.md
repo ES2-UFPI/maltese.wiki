@@ -2,6 +2,8 @@
 
 ## Visão Geral
 
+![](docs/images/maltese-software-architecture-overview.png)
+
 ## Detalhamento dos módulos
 
 ## Diagrama de implantação
