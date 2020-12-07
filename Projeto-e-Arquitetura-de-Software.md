@@ -7,7 +7,10 @@
 ### Cliente, Entregador e Fornecedor
 
 São os usuários do programa. Estão na visualização para mostrar quem são os componentes que irão interagir com a API.
-A API permite que dispositivos mobile e web façam chamadas para o sistema e execute certas ações, como autenticar e interagir com o sistema de pedidos.
+
+### Maltese API
+
+A API permite que dispositivos mobile e web façam chamadas para o sistema e execute certas ações, como autenticar e interagir com o sistema de pedidos e com o sistema de disponibilização de conteúdo.
 
 ## Detalhamento dos módulos
 
