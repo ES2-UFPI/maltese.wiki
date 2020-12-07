@@ -14,6 +14,8 @@ A camada de Banco de Dados guarda as informações do sistema.
 
 ## Detalhamento dos módulos
 
+A comunicação entre os módulos são feitas utilizando JSON, para aproveitar as facilidades do JavaScript.
+
 ### Cliente, Entregador e Fornecedor
 
 São os usuários do programa. Estão na visualização para mostrar quem são os componentes que irão interagir com a API.
