@@ -1,12 +1,10 @@
 Seja bem-vindo a Wiki do Maltese!
 
-# Product Backlog
+# Informações sobre o projeto
 
 - [Link para o Product Backlog](https://docs.google.com/spreadsheets/d/1r5dDJOf1xlScWjxd9BCZgLM66rZw7R4_2TW8TjLx0cU/edit?usp=sharing)
-
-# Projeto de Arquitetura de Software
-
 - [Descrição do Projeto de Arquitetura de Software](https://github.com/ES2-UFPI/maltese/wiki/Projeto-e-Arquitetura-de-Software)
+- [Planejamento de Iteraçôes]()
 
 # Tutoriais
 
