@@ -28,6 +28,13 @@ A API de Pedidos é responsável por receber os pedidos das camadas superiores e
 
 ### Authentication API
 
-Sistema para autenticação de usuários. Inclui login e cadastro.
+Sistema para autenticação de usuários. Inclui login e cadastro. Comunica-se com a API de Usuários para fazer operações relacionadas com seus cadastros.
+
+### Content API (API de Conteúdos)
+
+Sistema para mostrar o conteúdo disponível para os usuários da aplicação.
+Mostra informações sobre os itens disponíveis para pedido para os clientes.
+Mostra informações específicas para o entregador.
+Mostra informações sobre o seu ponto comercial na plataforma, incluindo itens disponíveis e pedidos em execução.
 
 ## Diagrama de implantação
