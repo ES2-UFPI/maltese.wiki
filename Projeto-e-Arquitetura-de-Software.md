@@ -22,5 +22,12 @@ São os usuários do programa. Estão na visualização para mostrar quem são o
 
 A API permite que dispositivos mobile e web façam chamadas para o sistema e execute certas ações, como autenticar e interagir com o sistema de pedidos e com o sistema de disponibilização de conteúdo.
 
-## Diagrama de implantação
+### Order API (API de Pedidos)
 
+A API de Pedidos é responsável por receber os pedidos das camadas superiores e encaminhar para o **Motor de Pedidos**, onde ele será devidamente processado. Nesse modelo são feitos algumas verificações simples, antes de repassar o pedido em si.
+
+### Authentication API
+
+Sistema para autenticação de usuários. Inclui login e cadastro.
+
+## Diagrama de implantação
