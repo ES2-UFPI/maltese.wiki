@@ -65,4 +65,15 @@ O motor de Banco de Dados é responsável por armazenar os dados da aplicação 
 Ele comunica-se com a camada de dados, e realiza os devidos procedimentos especificados pelo desenvolvedor, como *logging* ou *replicação*.
 A utilização de um motor permite o controle do fluxo de transferência.
 
+### Database (Banco de Dados)
+
+Armazena tudo com relação ao sistema.
+Armazena dados de usuários.
+Armazena informações dos pedidos.
+Armazena logs.
+Armazena itens de lojas criados.
+Armazena preferências.
+Armazena metadados relevantes.
+
+
 ## Diagrama de implantação
