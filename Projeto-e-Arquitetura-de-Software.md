@@ -52,6 +52,7 @@ O Motor de Pedidos é um sistema voltado para manipular os pedidos seguindo as r
 O Motor de Conteúdo é outro sistema voltado para manipulação do conteúdo.
 É também é isolado da API para gerar uma caixa-preta, permitindo a distribuição desse conteúdo para uma rede distribuída ou para processamento em nuvem.
 Ele serve para realizar processos de ordenação do conteúdo, baseado em preferências de usuário ou disponibilidade desse.
+Faz parte do conteúdo: itens de lojas, lojas, entregadores e qualquer outro item de sistema disponibilizado para escolha do usuário.
 
 ### Tracking Engine (Motor de Rastreamento)
 
