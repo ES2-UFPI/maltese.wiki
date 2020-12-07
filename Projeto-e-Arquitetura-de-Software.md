@@ -85,3 +85,5 @@ O diagrama de implementação acima mostra uma descrição visual da implementa�
 O cliente se comunica com os nossos servidores através de requisições emitidas pela aplicação no ambiente Web e Mobile.
 O servidor de aplicação está na nuvem, para garantir maior disponibilidade.
 O servidor de banco de dados está separado da aplicação, ou seja, você apenas referencia o mesmo, garantindo independência de infraestrutura entre a aplicação e o banco.
+
+A possibilidade de utilização de serviços externos na nuvem está disponível, para cobrir necessidades para features, como por exemplo, sistemas de *logging* ou *Amazon Elastic Search*.
