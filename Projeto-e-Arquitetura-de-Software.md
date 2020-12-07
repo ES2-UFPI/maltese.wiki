@@ -2,7 +2,7 @@
 
 ## Visão Geral
 
-[[https://github.com/ES2-UFPI/maltese/blob/main/docs/images/maltese-software-architecture-overview.png|alt=maltese-software-architecture-overview]]
+[[https://github.com/ES2-UFPI/maltese/blob/master/docs/images/maltese-software-architecture-overview.png|alt=maltese-software-architecture-overview]]
 
 ## Detalhamento dos módulos
 
