@@ -2,7 +2,7 @@
 
 ## Visão Geral
 
-![](docs/images/maltese-software-architecture-overview.png)
+![](/docs/images/maltese-software-architecture-overview.png)
 
 ## Detalhamento dos módulos
 
