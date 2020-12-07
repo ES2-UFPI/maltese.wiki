@@ -79,3 +79,9 @@ Armazena metadados relevantes.
 ## Diagrama de implantação
 
 [[https://github.com/ES2-UFPI/maltese/blob/master/docs/images/maltese-infrastructure-diagram.png|alt=maltese-infrastructure-diagram]]
+
+O diagrama de implementação acima mostra uma descrição visual da implementação desejada.
+
+O cliente se comunica com os nossos servidores através de requisições emitidas pela aplicação no ambiente Web e Mobile.
+O servidor de aplicação está na nuvem, para garantir maior disponibilidade.
+O servidor de banco de dados está separado da aplicação, ou seja, você apenas referencia o mesmo, garantindo independência de infraestrutura entre a aplicação e o banco.
