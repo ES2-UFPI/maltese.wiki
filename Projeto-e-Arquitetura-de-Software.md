@@ -77,3 +77,5 @@ Armazena metadados relevantes.
 
 
 ## Diagrama de implantação
+
+[[https://github.com/ES2-UFPI/maltese/blob/master/docs/images/maltese-infrastructure-diagram.png|alt=maltese-infrastructure-diagram]]
