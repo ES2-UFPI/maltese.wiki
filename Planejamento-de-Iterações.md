@@ -1,0 +1,37 @@
+# Histórico de revisões deste documento
+| Data | Versão | Descrição | Ator
+| --- | --- | --- | ---|
+| 07/12/2020 | 0.1 | Definição da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
+
+
+# 1º Iteração
+
+## Informações do sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | 09/12/2020|
+| Data de Término| 23/12/2020 |
+| Total de Pontos | 20 |
+| Duração | 14 dias |
+| Líder | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
+
+# Papéis
+| Papel | Nome |
+|:---|:---|
+| Desenvolvedor e Avaliador |[Wenderson]()|
+| Desenvolvedor e Avaliador |[Natanael]()|
+| Desenvolvedor e Avaliador |[Alexander]()|
+
+## Historia planejada do Sprint
+| Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
+|:---|:---|:---|:--- |:---|:---|
+Pedidos | Preparação do Backend Inicial |[iss7](https://github.com/ES2-UFPI/maltese/issues/7)| 4 | [João Pedro Patrocinio]() |  |
+Pedidos | Sistema de Produtos/Items |[iss8](https://github.com/ES2-UFPI/maltese/issues/8)| 3 | [Alexander]() | |
+Pedidos | Sistema de Pedidos |[iss9](https://github.com/ES2-UFPI/maltese/issues/9) | 3 | [Natanael]() |  |
+Entrega | Sistema de Entregas |[iss10](https://github.com/ES2-UFPI/maltese/issues/10)| 4 | [João Pedro Patrocinio]() |  |
+Visual | Criação de Views |[iss11](https://github.com/ES2-UFPI/maltese/issues/11)| 6 | [Wenderson]() |  |
+
+# Histórico de revisões deste documento
+| Data | Versão | Descrição | Ator
+| --- | --- | --- | ---|
+| 07/12/2020 | 0.1 | Definição da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
