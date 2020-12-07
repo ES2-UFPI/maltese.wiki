@@ -14,7 +14,7 @@ A camada de Banco de Dados guarda as informações do sistema.
 
 ## Detalhamento dos módulos
 
-A comunicação entre os módulos são feitas utilizando JSON, para aproveitar as facilidades do JavaScript.
+A **comunicação entre os módulos** são feitas utilizando **JSON**, para aproveitar as facilidades do **JavaScript** e do motor **Node.js**.
 
 ### Cliente, Entregador e Fornecedor
 
