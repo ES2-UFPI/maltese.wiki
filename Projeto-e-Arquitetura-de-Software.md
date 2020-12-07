@@ -37,4 +37,14 @@ Mostra informações sobre os itens disponíveis para pedido para os clientes.
 Mostra informações específicas para o entregador.
 Mostra informações sobre o seu ponto comercial na plataforma, incluindo itens disponíveis e pedidos em execução.
 
+### Users API (Usuários)
+
+Sistema para interagir com os dados de usuário na plataforma.
+Permite criar, modificar e deletar dados de usuários.
+
+### Order Engine (Motor de Pedidos)
+
+O Motor de Pedidos é um sistema voltado para manipular os pedidos seguindo as regras de negócio.
+É isolado da API para gerar uma caixa-preta, permitindo a distribuição desse conteúdo para uma rede distribuída ou para processamento em nuvem.
+
 ## Diagrama de implantação
