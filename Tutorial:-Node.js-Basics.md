@@ -99,6 +99,14 @@ Você pode instalá-los utilizando o **NPM**, através do comando:
 npm install --save express mongoose
 ```
 
+## Variáveis de Ambiente
+
+O programa utiliza variáveis de ambiente para armazenar certas variáveis do programa. Para os usuários do Windows, é necessário instalar o o seguinte pacote:
+
+```bash
+npm install -g win-node-env
+```
+
 ## Observações
 
 É fundamental que você tenha ao menos folheado a documentação de cada uma dessas bibliotecas.
