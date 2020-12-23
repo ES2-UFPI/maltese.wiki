@@ -1,9 +1,3 @@
-# Histórico de revisões deste documento
-| Data | Versão | Descrição | Ator
-| --- | --- | --- | ---|
-| 07/12/2020 | 0.1 | Definição da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
-
-
 # 1º Iteração
 
 ## Informações do sprint
