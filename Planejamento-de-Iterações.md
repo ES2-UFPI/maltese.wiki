@@ -39,6 +39,7 @@ Visual | Criação de Views |[iss11](https://github.com/ES2-UFPI/maltese/issues/
 [Wenderson]()| 1 | Cuidou do Frontend quase todo sozinho. |
 [Natanael]()| 1 | Bem adiantado com relação ao que foi pedido. |
 [Alexander]()| 1 | Bem disposto a ajudar nas outras tarefas. |
+| Avaliação Geral | Avaliação de Esforço |
 
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
