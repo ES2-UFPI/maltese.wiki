@@ -6,6 +6,7 @@ Seja bem-vindo a Wiki do Maltese!
 - [Descrição do Projeto de Arquitetura de Software](https://github.com/ES2-UFPI/maltese/wiki/Projeto-e-Arquitetura-de-Software)
 - [Planejamento de Iteraçôes](https://github.com/ES2-UFPI/maltese/wiki/Planejamento-de-Itera%C3%A7%C3%B5es)
 - [Maltese Mobile: React Native Application Repository](https://github.com/ES2-UFPI/malteseApp)
+- [Release Notes]()
 
 # Tutoriais
 
