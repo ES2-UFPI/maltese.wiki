@@ -32,7 +32,16 @@ Pedidos | Sistema de Pedidos |[iss9](https://github.com/ES2-UFPI/maltese/issues/
 Entrega | Sistema de Entregas |[iss10](https://github.com/ES2-UFPI/maltese/issues/10)| 4 | [João Pedro Patrocinio]() |  |
 Visual | Criação de Views |[iss11](https://github.com/ES2-UFPI/maltese/issues/11)| 6 | [Wenderson]() |  |
 
+## Avaliação dos Membros
+| Membro | Avaliação de Esforço | Observações |
+|:---|:---|:---|
+[João Pedro Patrocinio]()| 1 | |
+[Wenderson]()| 1 | |
+[Natanael]()| 1 | |
+[Alexander]()| 1 | |
+
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
 | 07/12/2020 | 0.1 | Definição da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
+| 23/12/2020 | 0.2 | Avaliação da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
