@@ -3,9 +3,9 @@
 ## Maltese v0.1.0
 
 ### Novidades
-- Implementação da infraestrutura necessária para utilização do app
-- Desenvolvimento de telas para a aplicação mobile
-- Integração parcial do aplicativo mobile com o backend
+- [Implementação da infraestrutura necessária para utilização do app]()
+- [Desenvolvimento de telas para a aplicação mobile]()
+- [Integração parcial do aplicativo mobile com o backend]()
 
 ### Melhorias
 N/A - Primeira Release
