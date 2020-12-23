@@ -39,8 +39,9 @@ Visual | Criação de Views |[iss11](https://github.com/ES2-UFPI/maltese/issues/
 [Wenderson]()| 1 | Cuidou do Frontend quase todo sozinho. |
 [Natanael]()| 1 | Bem adiantado com relação ao que foi pedido. |
 [Alexander]()| 1 | Bem disposto a ajudar nas outras tarefas. |
-|:---|:---|
-| Avaliação Geral | Avaliação de Esforço |
+
+### Avaliação Geral
+A equipe trabalhou muito bem. Tudo o que foi pedido foi entregue e ainda houve sugestões de como melhorar cada parte do sistema. Houve proatividade, alguns erros iniciais, mas tudo correu excelentemente bem. A sprint gerou mais resultados do que o planejado.
 
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
