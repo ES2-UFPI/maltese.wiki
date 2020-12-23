@@ -18,6 +18,7 @@
 # Papéis
 | Papel | Nome |
 |:---|:---|
+| Desenvolvedor e Avaliador |[João Pedro Patrocinio](https://github.com/jpedrodsp)|
 | Desenvolvedor e Avaliador |[Wenderson]()|
 | Desenvolvedor e Avaliador |[Natanael]()|
 | Desenvolvedor e Avaliador |[Alexander]()|
