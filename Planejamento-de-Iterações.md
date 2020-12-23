@@ -35,10 +35,10 @@ Visual | Criação de Views |[iss11](https://github.com/ES2-UFPI/maltese/issues/
 ## Avaliação dos Membros
 | Membro | Avaliação de Esforço | Observações |
 |:---|:---|:---|
-[João Pedro Patrocinio]()| 1 | |
-[Wenderson]()| 1 | |
-[Natanael]()| 1 | |
-[Alexander]()| 1 | |
+[João Pedro Patrocinio]()| 1 | OK. Realizou todas as atividades. Não consigo autoavaliar. |
+[Wenderson]()| 1 | Cuidou do Frontend quase todo sozinho. |
+[Natanael]()| 1 | Bem adiantado com relação ao que foi pedido. |
+[Alexander]()| 1 | Bem disposto a ajudar nas outras tarefas. |
 
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
