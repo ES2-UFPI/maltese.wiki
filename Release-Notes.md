@@ -2,6 +2,9 @@
 
 ## Maltese v0.1.0
 
+### Link
+A definir
+
 ### Novidades + Melhorias
 - [(**Novidade!)** Implementação da infraestrutura necessária para utilização do app](https://github.com/ES2-UFPI/maltese/milestone/2)
 - [**(Novidade!)** Desenvolvimento de telas para a aplicação mobile](https://github.com/ES2-UFPI/maltese/issues/11)
