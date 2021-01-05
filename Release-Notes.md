@@ -3,7 +3,7 @@
 ## Maltese v0.1.0
 
 ### Link para Release
-- A definir -
+https://github.com/ES2-UFPI/maltese/releases/tag/0.1.0
 
 ### Novidades + Melhorias
 - [(**Novidade!)** Implementação da infraestrutura necessária para utilização do app](https://github.com/ES2-UFPI/maltese/milestone/2)
