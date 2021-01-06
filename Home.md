@@ -7,6 +7,7 @@ Seja bem-vindo a Wiki do Maltese!
 - [Planejamento de Iteraçôes](https://github.com/ES2-UFPI/maltese/wiki/Planejamento-de-Itera%C3%A7%C3%B5es)
 - [Maltese Mobile: React Native Application Repository](https://github.com/ES2-UFPI/malteseApp)
 - [Release Notes](https://github.com/ES2-UFPI/maltese/wiki/Release-Notes)
+- [Documento de Encerramento de Iterações](https://github.com/ES2-UFPI/maltese/wiki/Encerramento-de-Itera%C3%A7%C3%B5es)
 
 # Tutoriais
 
