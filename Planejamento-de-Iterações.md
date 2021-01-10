@@ -51,7 +51,7 @@ A equipe trabalhou muito bem. Tudo o que foi pedido foi entregue e ainda houve s
 |:--- |:--- |
 | Data de Início | 11/01/2021 |
 | Data de Término| 20/01/2021 |
-| Total de Pontos | x |
+| Total de Pontos | 54 |
 | Duração | 9 dias |
 | Líder | [Alexander Victor](https://github.com/alex-oliv) |
 
@@ -63,15 +63,23 @@ A equipe trabalhou muito bem. Tudo o que foi pedido foi entregue e ainda houve s
 | Desenvolvedor e Avaliador |[Natanael Araujo]()|
 | Desenvolvedor e Avaliador |[Wenderson Pacheco]()|
 
-
 ## Historia planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Segurança | Realizar de login |[](https://github.com/ES2-UFPI/maltese/issues/7)| x | [João Pedro Patrocinio]() |  |
-Dados de usuário | Cadastrar usuário |[](https://github.com/ES2-UFPI/maltese/issues/8)| x | [Alexander]() | |
-Dados de usuário | Cadastrar cliente |[](https://github.com/ES2-UFPI/maltese/issues/9) | x | [Natanael]() |  |
-Dados de usuário | Cadastrar fornecedor |[](https://github.com/ES2-UFPI/maltese/issues/10)| x | [João Pedro Patrocinio]() |  |
-Dados de usuário | Cadastrar entregador |[](https://github.com/ES2-UFPI/maltese/issues/11)| x | [Wenderson]() |  |
-Pedido | Pesquisar produtos |[](https://github.com/ES2-UFPI/maltese/issues/7)| x | [João Pedro Patrocinio]() |  |
-Pedido | Aceitar pedido pelo Entregador |[](https://github.com/ES2-UFPI/maltese/issues/8)| x | [Alexander]() | |
-Comunicação entre as partes | Visualizar mensagens de entrega (recebimento) |[](https://github.com/ES2-UFPI/maltese/issues/9) | x | [Natanael]() |  |
+Segurança | Realizar de login |[]()| 5 | []() |  |
+Dados de usuário | Cadastrar usuário |[]()| 3 | []() |  |
+Dados de usuário | Cadastrar cliente |[]() | 5 | []() |  |
+Dados de usuário | Cadastrar fornecedor |[]()| 5 | []() |  |
+Dados de usuário | Cadastrar entregador |[]()| 5 | []() |  |
+Pedido | Gerenciar produtos |[]()| 5 | []() |  |
+Pedido | Pesquisar produtos |[]()| 5 | []() |  |
+Pedido | Aceitar pedido pelo Entregador |[]()| 8 | []() |  |
+Comunicação entre as partes | Visualizar mensagens de entrega (recebimento) |[]() | 13 | []() |  |
+
+## Avaliação dos Membros
+| Membro | Avaliação de Esforço | Observações |
+|:---|:---|:---|
+[Alexander Victor]()|  |  |
+[João Pedro Patrocinio]()|  |  |
+[Natanael Araujo]()|  |  |
+[Wenderson Pacheco]()|  |  |
