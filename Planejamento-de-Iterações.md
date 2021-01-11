@@ -52,7 +52,7 @@ A equipe trabalhou muito bem. Tudo o que foi pedido foi entregue e ainda houve s
 |:--- |:--- |
 | Data de Início | 11/01/2021 |
 | Data de Término| 20/01/2021 |
-| Total de Pontos | 54 |
+| Total de Pontos | 39 |
 | Duração | 9 dias |
 | Líder | [Alexander Victor](https://github.com/alex-oliv) |
 
@@ -67,15 +67,11 @@ A equipe trabalhou muito bem. Tudo o que foi pedido foi entregue e ainda houve s
 ## Historia planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Segurança | Realizar de login |[]()| 5 | []() |  |
-Dados de usuário | Cadastrar usuário |[]()| 3 | []() |  |
-Dados de usuário | Cadastrar cliente |[]() | 5 | []() |  |
-Dados de usuário | Cadastrar fornecedor |[]()| 5 | []() |  |
-Dados de usuário | Cadastrar entregador |[]()| 5 | []() |  |
-Pedido | Gerenciar produtos |[]()| 5 | []() |  |
-Pedido | Pesquisar produtos |[]()| 5 | []() |  |
-Pedido | Aceitar pedido pelo Entregador |[]()| 8 | []() |  |
-Comunicação entre as partes | Visualizar mensagens de entrega (recebimento) |[]() | 13 | []() |  |
+Dados de usuário | Cadastrar usuários |[#51](https://github.com/ES2-UFPI/maltese/issues/51), [#52](https://github.com/ES2-UFPI/maltese/issues/52), [#53](https://github.com/ES2-UFPI/maltese/issues/53), [#54](https://github.com/ES2-UFPI/maltese/issues/54), [#55](https://github.com/ES2-UFPI/maltese/issues/55), [#56](https://github.com/ES2-UFPI/maltese/issues/56), [#57](https://github.com/ES2-UFPI/maltese/issues/57) | 8 | []() |  |
+Pedido | Gerenciar produtos pelo fornecedor | [#58](https://github.com/ES2-UFPI/maltese/issues/58), [#59](https://github.com/ES2-UFPI/maltese/issues/59), [#60](https://github.com/ES2-UFPI/maltese/issues/60) | 5 | []() |  |
+Pedido | Pesquisar produtos pelo cliente | [#61](https://github.com/ES2-UFPI/maltese/issues/61) | 5 | []() |  |
+Pedido | Aceitar pedido pelo Entregador | [#62](https://github.com/ES2-UFPI/maltese/issues/62), [#63](https://github.com/ES2-UFPI/maltese/issues/63) | 8 | []() |  |
+Comunicação entre as partes | Visualizar mensagens de entrega (recebimento) | [#64](https://github.com/ES2-UFPI/maltese/issues/64) | 13 | []() |  |
 
 ## Avaliação dos Membros
 | Membro | Avaliação de Esforço | Observações |
