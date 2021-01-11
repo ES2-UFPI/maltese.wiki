@@ -22,8 +22,8 @@
 |:---|:---|:---|:--- |:---|:---|
 Pedidos | Preparação do Backend Inicial |[iss7](https://github.com/ES2-UFPI/maltese/issues/7)| 4 | [João Pedro Patrocinio]() | X |
 Pedidos | Infraestrutura do Sistema de Produtos/Items |[iss8](https://github.com/ES2-UFPI/maltese/issues/8)| 3 | [Alexander]() | X |
-Pedidos | Infraestrutura do Sistema de Pedidos |[iss9](https://github.com/ES2-UFPI/maltese/issues/9) | 3 | [Natanael]() | X |
-Entrega | Infraestrutura do Sistema de Entregas |[iss10](https://github.com/ES2-UFPI/maltese/issues/10)| 4 | [João Pedro Patrocinio]() | X |
+Pedidos | Infraestrutura do Sistema de Pedidos |[iss9](https://github.com/ES2-UFPI/maltese/issues/9), [iss25](https://github.com/ES2-UFPI/maltese/issues/25) | 3 | [Natanael]() | X |
+Entrega | Infraestrutura do Sistema de Entregas |[iss10](https://github.com/ES2-UFPI/maltese/issues/10), [iss25](https://github.com/ES2-UFPI/maltese/issues/25)| 4 | [João Pedro Patrocinio]() | X |
 Visual | Criação de Views dos sistemas anteriores |[iss11](https://github.com/ES2-UFPI/maltese/issues/11)| 6 | [Wenderson]() | X |
 
 ## Avaliação dos Membros
