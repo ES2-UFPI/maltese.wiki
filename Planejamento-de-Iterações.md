@@ -21,10 +21,10 @@
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
 Pedidos | Preparação do Backend Inicial |[iss7](https://github.com/ES2-UFPI/maltese/issues/7)| 4 | [João Pedro Patrocinio]() |  |
-Pedidos | Sistema de Produtos/Items |[iss8](https://github.com/ES2-UFPI/maltese/issues/8)| 3 | [Alexander]() | |
-Pedidos | Sistema de Pedidos |[iss9](https://github.com/ES2-UFPI/maltese/issues/9) | 3 | [Natanael]() |  |
-Entrega | Sistema de Entregas |[iss10](https://github.com/ES2-UFPI/maltese/issues/10)| 4 | [João Pedro Patrocinio]() |  |
-Visual | Criação de Views |[iss11](https://github.com/ES2-UFPI/maltese/issues/11)| 6 | [Wenderson]() |  |
+Pedidos | Infraestrutura do Sistema de Produtos/Items |[iss8](https://github.com/ES2-UFPI/maltese/issues/8)| 3 | [Alexander]() | |
+Pedidos | Infraestrutura do Sistema de Pedidos |[iss9](https://github.com/ES2-UFPI/maltese/issues/9) | 3 | [Natanael]() |  |
+Entrega | Infraestrutura do Sistema de Entregas |[iss10](https://github.com/ES2-UFPI/maltese/issues/10)| 4 | [João Pedro Patrocinio]() |  |
+Visual | Criação de Views dos sistemas anteriores |[iss11](https://github.com/ES2-UFPI/maltese/issues/11)| 6 | [Wenderson]() |  |
 
 ## Avaliação dos Membros
 | Membro | Avaliação de Esforço | Observações |
@@ -42,6 +42,7 @@ A equipe trabalhou muito bem. Tudo o que foi pedido foi entregue e ainda houve s
 | --- | --- | --- | ---|
 | 07/12/2020 | 0.1 | Definição da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
 | 23/12/2020 | 0.2 | Avaliação da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
+| 11/01/2021 | 0.2 | Correção da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
 
 ---
 # 2º Iteração
