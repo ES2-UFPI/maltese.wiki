@@ -42,7 +42,7 @@ A equipe trabalhou muito bem. Tudo o que foi pedido foi entregue e ainda houve s
 | --- | --- | --- | ---|
 | 07/12/2020 | 0.1 | Definição da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
 | 23/12/2020 | 0.2 | Avaliação da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
-| 11/01/2021 | 0.2 | Correção da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
+| 11/01/2021 | 0.3 | Correção da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
 
 ---
 # 2º Iteração
