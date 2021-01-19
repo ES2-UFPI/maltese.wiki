@@ -4,7 +4,7 @@ Seja bem-vindo a Wiki do Maltese!
 
 - [Link para o Product Backlog](https://docs.google.com/spreadsheets/d/1r5dDJOf1xlScWjxd9BCZgLM66rZw7R4_2TW8TjLx0cU/edit?usp=sharing)
 - [Descrição do Projeto de Arquitetura de Software](https://github.com/ES2-UFPI/maltese/wiki/Projeto-e-Arquitetura-de-Software)
-- [Planejamento de Iteraçôes](https://github.com/ES2-UFPI/maltese/wiki/Planejamento-de-Itera%C3%A7%C3%B5es)
+- [Planejamento de Iterações](https://github.com/ES2-UFPI/maltese/wiki/Planejamento-de-Itera%C3%A7%C3%B5es)
 - [Maltese Mobile: React Native Application Repository](https://github.com/ES2-UFPI/malteseApp)
 - [Release Notes](https://github.com/ES2-UFPI/maltese/wiki/Release-Notes)
 - [Documento de Encerramento de Iterações](https://github.com/ES2-UFPI/maltese/wiki/Encerramento-de-Itera%C3%A7%C3%B5es)
