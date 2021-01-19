@@ -1,3 +1,11 @@
+# Histórico de revisões deste documento
+| Data | Versão | Descrição | Ator
+| --- | --- | --- | ---|
+| 07/12/2020 | 0.1 | Definição da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
+| 23/12/2020 | 0.2 | Avaliação da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
+| 11/01/2021 | 0.3 | Correção da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
+| 11/01/2021 | 0.4 | Definição da segunda iteração | [Alexander Victor](https://github.com/alex-oliv) |
+
 # 1º Iteração
 
 ## Informações do sprint
@@ -37,12 +45,31 @@ Visual | Criação de Views dos sistemas anteriores |[iss11](https://github.com/
 ### Avaliação Geral
 A equipe trabalhou muito bem. Tudo o que foi pedido foi entregue e ainda houve sugestões de como melhorar cada parte do sistema. Houve proatividade, alguns erros iniciais, mas tudo correu excelentemente bem. A sprint gerou mais resultados do que o planejado.
 
-# Histórico de revisões deste documento
-| Data | Versão | Descrição | Ator
-| --- | --- | --- | ---|
-| 07/12/2020 | 0.1 | Definição da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
-| 23/12/2020 | 0.2 | Avaliação da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
-| 11/01/2021 | 0.3 | Correção da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
+## Sprint Review
+
+### Planejado
+
+- Implementação da infraestrutura necessária para o programa funcionar corretamente;
+- Sistemas de loja, pedido, carrinho e entrega;
+- Criação de telas para serem utilizadas no ambiente mobile;
+
+### Implementado
+
+- Todas as funcionalidades e sistemas foram implementadas na infraestrutura;
+- Todas as telas foram entregues;
+
+## Sprint Retrospective
+
+### Problemas
+
+- A documentação do planejamento foi errônea, por não descrever as funcionalidades palpáveis para o cliente;
+- Alguns nomes de milestones estão confusos ("iteração" ao invés de "reunião");
+
+### Ações de Solução
+
+- Documentar nas issues principais uma descrição melhor do que foi entregue;
+- Realizar o linking para as subissues e milestones;
+- Nas próximas iterações, quebrar os problemas em mais issues e documentá-la apropriadamente;
 
 ---
 # 2º Iteração
@@ -84,3 +111,23 @@ Dados de usuário | Diferenciação de papeis do usuário dentro do sistema | [#
 [João Pedro Patrocinio]()|  |  |
 [Natanael Araujo]()|  |  |
 [Wenderson Pacheco]()|  |  |
+
+## Sprint Review
+
+### Planejado
+
+- ;
+
+### Implementado
+
+- ;
+
+## Sprint Retrospective
+
+### Problemas
+
+- ;
+
+### Ações de Solução
+
+- ;
