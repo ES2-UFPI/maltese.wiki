@@ -108,10 +108,10 @@ Dados de usuário | Diferenciação de papeis do usuário dentro do sistema | [#
 ## Avaliação dos Membros
 | Membro | Avaliação de Esforço | Desempenho |
 |:---|:---|:---|
-[Alexander Victor]()| 1 | Realizou todas as atividades corretamente. |
-[João Pedro Patrocinio]()| 1 | Realizou todas as atividades corretamente. |
-[Natanael Araujo]()| 1 | Realizou todas as atividades corretamente. |
-[Wenderson Pacheco]()| 1 | Realizou todas as atividades corretamente. |
+[Alexander Victor]()| 1 | Realizou todas as atividades designadas corretamente. |
+[João Pedro Patrocinio]()| 1 | Realizou todas as atividades designadas corretamente. |
+[Natanael Araujo]()| 1 | Realizou todas as atividades designadas corretamente. |
+[Wenderson Pacheco]()| 1 | Realizou todas as atividades designadas corretamente. |
 
 ## Sprint Review
 
