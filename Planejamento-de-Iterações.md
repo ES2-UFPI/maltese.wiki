@@ -1,10 +1,11 @@
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
-| 07/12/2020 | 0.1 | Definição da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
-| 23/12/2020 | 0.2 | Avaliação da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
-| 11/01/2021 | 0.3 | Correção da primeira iteração | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
-| 11/01/2021 | 0.4 | Definição da segunda iteração | [Alexander Victor](https://github.com/alex-oliv) |
+| 07/12/2020 | 0.1 | 1° Sprint: Definição | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
+| 23/12/2020 | 0.2 | 1° Sprint: Avaliação | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
+| 11/01/2021 | 0.3 | 1° Sprint: Correção | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
+| 11/01/2021 | 0.4 | 2° Sprint: Definição | [Alexander Victor](https://github.com/alex-oliv) |
+| 20/01/2021 | 0.5 | 2° Sprint: Avaliação e Review | [Alexander Victor](https://github.com/alex-oliv) |
 
 # 1º Iteração
 
@@ -94,40 +95,43 @@ A equipe trabalhou muito bem. Tudo o que foi pedido foi entregue e ainda houve s
 ## Historia planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Pedido | Como cliente, pesquisar em todos as lojas | [#61](https://github.com/ES2-UFPI/maltese/issues/61) | 5 | [Wenderson]() |  |
-Pedido | Como cliente, selecionar produtos para o carrinho | [#66](https://github.com/ES2-UFPI/maltese/issues/66) | 1 | [Wenderson]() |  |
-Pedido | Como cliente, realizar o pedido | [#67](https://github.com/ES2-UFPI/maltese/issues/67) | 1 | [Wenderson]() |  |
-Pedido | Como fornecedor, aceitar o pedido | [#68](https://github.com/ES2-UFPI/maltese/issues/68) | 1 | [Alexander]() |  |
-Pedido | Como fornecedor, confirmar prontidão de pedido | [#68](https://github.com/ES2-UFPI/maltese/issues/68) | 1 | [Alexander]() |
-Pedido | Como fornecedor, gerenciar produtos | [#58](https://github.com/ES2-UFPI/maltese/issues/58), [#59](https://github.com/ES2-UFPI/maltese/issues/59), [#60](https://github.com/ES2-UFPI/maltese/issues/60) | 5 | [João Pedro](), [Natanael]() |  |
-Pedido | Como entregador, aceitar pedidos que já estão prontos | [#62](https://github.com/ES2-UFPI/maltese/issues/62), [#63](https://github.com/ES2-UFPI/maltese/issues/63) | 8 | [Alexander](), [João Pedro]() |  |
-Pedido | Como cliente, confirmar recebimento do pedido | [#69](https://github.com/ES2-UFPI/maltese/issues/69) | 5 | [João Pedro]() |  |
-Dados de usuário | Diferenciação de papeis do usuário dentro do sistema | [#52](https://github.com/ES2-UFPI/maltese/issues/52) | 3 | [Natanael]() |  |
+Pedido | Como cliente, pesquisar em todos as lojas | [#61](https://github.com/ES2-UFPI/maltese/issues/61) | 5 | [Wenderson]() | X |
+Pedido | Como cliente, selecionar produtos para o carrinho | [#66](https://github.com/ES2-UFPI/maltese/issues/66) | 1 | [Wenderson]() | X |
+Pedido | Como cliente, realizar o pedido | [#67](https://github.com/ES2-UFPI/maltese/issues/67) | 1 | [Wenderson]() | X |
+Pedido | Como fornecedor, aceitar o pedido | [#68](https://github.com/ES2-UFPI/maltese/issues/68) | 1 | [Alexander]() | X |
+Pedido | Como fornecedor, confirmar prontidão de pedido | [#68](https://github.com/ES2-UFPI/maltese/issues/68) | 1 | [Alexander]() | X |
+Pedido | Como fornecedor, gerenciar produtos | [#58](https://github.com/ES2-UFPI/maltese/issues/58), [#59](https://github.com/ES2-UFPI/maltese/issues/59), [#60](https://github.com/ES2-UFPI/maltese/issues/60) | 5 | [João Pedro](), [Natanael]() | X |
+Pedido | Como entregador, aceitar pedidos que já estão prontos | [#62](https://github.com/ES2-UFPI/maltese/issues/62), [#63](https://github.com/ES2-UFPI/maltese/issues/63) | 8 | [Alexander](), [João Pedro]() | X |
+Pedido | Como cliente, confirmar recebimento do pedido | [#69](https://github.com/ES2-UFPI/maltese/issues/69) | 5 | [João Pedro]() | X |
+Dados de usuário | Diferenciação de papeis do usuário dentro do sistema | [#52](https://github.com/ES2-UFPI/maltese/issues/52) | 3 | [Natanael]() | X |
 
 ## Avaliação dos Membros
-| Membro | Avaliação de Esforço | Observações |
+| Membro | Avaliação de Esforço | Desempenho |
 |:---|:---|:---|
-[Alexander Victor]()|  |  |
-[João Pedro Patrocinio]()|  |  |
-[Natanael Araujo]()|  |  |
-[Wenderson Pacheco]()|  |  |
+[Alexander Victor]()| 1 | Realizou todas as atividades corretamente. |
+[João Pedro Patrocinio]()| 1 | Realizou todas as atividades corretamente. |
+[Natanael Araujo]()| 1 | Realizou todas as atividades corretamente. |
+[Wenderson Pacheco]()| 1 | Realizou todas as atividades corretamente. |
 
 ## Sprint Review
 
 ### Planejado
 
-- ;
+- Diferenciação de papéis do usuário: quando usuário logar no sistema, ele pode escolher entrar como cliente, entregador ou fornecedor;
+- Funcionalidades como cliente: poder pesquisar um produto em todas as lojas cadastradas no sistema, poder selecionar produtos para o carrinho, realizar o pedido e confirmar o recebeimento do pedido;
+- Funcionalidades como fornecedor: poder verificar, aceitar e confirmar um pedido e poder gerenciar os produtos;
+- Fincionalidade como entregador, poder aceitar pedidos que já estão prontos;
 
 ### Implementado
 
-- ;
+- Todas as funcionalidades propostas acima foram implementadas;
 
 ## Sprint Retrospective
 
 ### Problemas
 
-- ;
+- Maioria da equipe ter poucos conhecimentos em desenvolvimento frontend;
 
 ### Ações de Solução
 
-- ;
+- Realizar reuniões com o intuito de ensinar o necessário para poder completar as tarefas proposta para o frontend;
