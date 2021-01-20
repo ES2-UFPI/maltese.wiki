@@ -112,3 +112,26 @@ Dados de usuário | Diferenciação de papeis do usuário dentro do sistema | [#
 [João Pedro Patrocinio]()| 1 | Realizou todas as atividades designadas corretamente. |
 [Natanael Araujo]()| 1 | Realizou todas as atividades designadas corretamente. |
 [Wenderson Pacheco]()| 1 | Realizou todas as atividades designadas corretamente. |
+
+## Sprint Review
+
+### Planejado
+
+- Diferenciação de papéis do usuário: quando usuário logar no sistema, ele pode escolher entrar como cliente, entregador ou fornecedor;
+- Funcionalidades como cliente: poder pesquisar um produto em todas as lojas cadastradas no sistema, poder selecionar produtos para o carrinho, realizar o pedido e confirmar o recebeimento do pedido;
+- Funcionalidades como fornecedor: poder verificar, aceitar e confirmar um pedido e poder gerenciar os produtos;
+- Fincionalidade como entregador, poder aceitar pedidos que já estão prontos;
+
+### Implementado
+
+- Todas as funcionalidades propostas acima foram implementadas;
+
+## Sprint Retrospective
+
+### Problemas
+
+- Maioria da equipe ter poucos conhecimentos em desenvolvimento frontend;
+
+### Ações de Solução
+
+- Realizar reuniões com o intuito de ensinar o necessário para poder completar as tarefas proposta para o frontend;
