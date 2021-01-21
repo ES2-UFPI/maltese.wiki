@@ -130,8 +130,8 @@ Dados de usuário | Diferenciação de papeis do usuário dentro do sistema | [#
 
 ### Problemas
 
-- Maioria da equipe ter poucos conhecimentos em desenvolvimento frontend;
+- Maioria dos membros da equipe ter poucos conhecimentos em desenvolvimento frontend;
 
 ### Ações de Solução
 
-- Realizar reuniões com o intuito de ensinar o necessário para poder completar as tarefas proposta para o frontend;
+- Realizar reuniões com o intuito de os que sabem ensinarem para os que não sabem, o necessário para poder completar as tarefas proposta para o frontend;
