@@ -6,6 +6,7 @@
 | 11/01/2021 | 0.3 | 1° Sprint: Correção | [João Pedro Patrocinio](https://github.com/jpedrodsp) |
 | 11/01/2021 | 0.4 | 2° Sprint: Definição | [Alexander Victor](https://github.com/alex-oliv) |
 | 20/01/2021 | 0.5 | 2° Sprint: Avaliação e Review | [Alexander Victor](https://github.com/alex-oliv) |
+| 22/01/2021 | 0.6 | 3° Sprint: Definição | [Natanael Araujo](https://github.com/natannear) |
 
 # 1º Iteração
 
@@ -159,14 +160,14 @@ Dados de usuário | Diferenciação de papeis do usuário dentro do sistema | [#
 ## Historia planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Pedido | ? | [#61](https://github.com/ES2-UFPI/maltese/issues/61) | 0 | [Wenderson]() |  |
-Pedido | ? | [#66](https://github.com/ES2-UFPI/maltese/issues/66) | 0 | [Wenderson]() |  |
-Pedido | ? | [#67](https://github.com/ES2-UFPI/maltese/issues/67) | 0 | [Wenderson]() |  |
-Pedido | ? | [#68](https://github.com/ES2-UFPI/maltese/issues/68) | 0 | [Alexander]() |  |
-Pedido | ? | [#68](https://github.com/ES2-UFPI/maltese/issues/68) | 0 | [Alexander]() |  |
-Pedido | ? | [#58](https://github.com/ES2-UFPI/maltese/issues/58) | 0 | [Natanael]() |  |
-Pedido | ? | [#62](https://github.com/ES2-UFPI/maltese/issues/62) | 0 | [João Pedro]() |  |
-Pedido | ? | [#69](https://github.com/ES2-UFPI/maltese/issues/69) | 0 | [João Pedro]() |  |
+Pedido | como usuario, permitir a verificação do histórico de pedidos | [#61](https://github.com/ES2-UFPI/maltese/issues/61) | 0 | [Wenderson]() |  |
+Pedido | como cliente, permitir a avaliação do pedido | [#66](https://github.com/ES2-UFPI/maltese/issues/66) | 0 | [Wenderson]() |  |
+Pedido | como entregador, informar ao fornecedor a finalização da entrega | [#67](https://github.com/ES2-UFPI/maltese/issues/67) | 0 | [Wenderson]() |  |
+Dados de usuário | como usuario, permitir a atualização de suas informações | [#68](https://github.com/ES2-UFPI/maltese/issues/68) | 0 | [Alexander]() |  |
+Dados de usuário | criar tela para o cadastro de usuario | [#68](https://github.com/ES2-UFPI/maltese/issues/68) | 0 | [Alexander]() |  |
+Dados de usuário | criar tela para login na plataforma | [#58](https://github.com/ES2-UFPI/maltese/issues/58) | 0 | [Natanael]() |  |
+Pedido | permitir envio de mensagens entre cliente e entregador | [#62](https://github.com/ES2-UFPI/maltese/issues/62) | 0 | [João Pedro]() |  |
+Pedido | permitir envio de mensagens entre fornecedor e entregador | [#69](https://github.com/ES2-UFPI/maltese/issues/69) | 0 | [João Pedro]() |  |
 Dados de usuário | ? | [#52](https://github.com/ES2-UFPI/maltese/issues/52) | 0 | [Natanael]() |  |
 
 ## Avaliação dos Membros
@@ -182,19 +183,18 @@ Dados de usuário | ? | [#52](https://github.com/ES2-UFPI/maltese/issues/52) | 0
 ### Planejado
 
 - Diferenciação de papéis do usuário: quando usuário logar no sistema, ele pode escolher entrar como cliente, entregador ou fornecedor;
-- Funcionalidades como cliente: poder pesquisar um produto em todas as lojas cadastradas no sistema, poder selecionar produtos para o carrinho, realizar o pedido e confirmar o recebeimento do pedido;
-- Funcionalidades como fornecedor: poder verificar, aceitar e confirmar um pedido e poder gerenciar os produtos;
-- Funcionalidade como entregador, poder aceitar pedidos que já estão prontos;
+
 
 ### Implementado
 
-
+-
 
 ## Sprint Retrospective
 
 ### Problemas
 
-
+-
 
 ### Ações de Solução
 
+-
