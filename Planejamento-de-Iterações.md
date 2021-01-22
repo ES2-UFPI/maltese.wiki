@@ -145,7 +145,7 @@ Dados de usuário | Diferenciação de papeis do usuário dentro do sistema | [#
 |:--- |:--- |
 | Data de Início | 25/01/2021 |
 | Data de Término| 01/02/2021 |
-| Total de Pontos | ? |
+| Total de Pontos | 27 |
 | Duração | 8 dias |
 | Líder | [Natanael Araujo](https://github.com/natannear) |
 
@@ -160,13 +160,14 @@ Dados de usuário | Diferenciação de papeis do usuário dentro do sistema | [#
 ## Historia planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Pedido | como usuario, permitir a verificação do histórico de pedidos | [#61](https://github.com/ES2-UFPI/maltese/issues/61) | 0 | [Wenderson]() |  |
-Pedido | como cliente, permitir a avaliação do pedido | [#66](https://github.com/ES2-UFPI/maltese/issues/66) | 0 | [Wenderson]() |  |
-Dados de usuário | como usuario, permitir a atualização de suas informações | [#68](https://github.com/ES2-UFPI/maltese/issues/68) | 0 | [Alexander]() |  |
-Pedido | permitir envio de mensagens entre cliente e entregador | [#62](https://github.com/ES2-UFPI/maltese/issues/62) | 0 | [João Pedro]() |  |
-Pedido | permitir envio de mensagens entre fornecedor e entregador | [#69](https://github.com/ES2-UFPI/maltese/issues/69) | 0 | [João Pedro]() |  |
-Dados de usuário | como usuario, logar na plataforma | [#58](https://github.com/ES2-UFPI/maltese/issues/58) | 0 | [Natanael]() |  |
-Dados de usuário | criar tela para o cadastro de usuario | [#68](https://github.com/ES2-UFPI/maltese/issues/68) | 0 | [Alexander]() |  |
+Pedido | como usuario, permitir a verificação do histórico de pedidos | [#81](https://github.com/ES2-UFPI/maltese/issues/81) | 3 | [Wenderson]() |  |
+Pedido | como cliente, permitir o cancelamento do pedido | [#84](https://github.com/ES2-UFPI/maltese/issues/84) | 3 | [Wenderson]() |  |
+Avaliação | como cliente, permitir a avaliação do pedido | [#83](https://github.com/ES2-UFPI/maltese/issues/83) | 5 | [Wenderson]() |  |
+Dados de usuário | como usuario, permitir a atualização de suas informações | [#85](https://github.com/ES2-UFPI/maltese/issues/85) | 5 | [Alexander]() |  |
+Comunicação entre as partes | permitir envio de mensagens entre cliente e entregador | [#62](https://github.com/ES2-UFPI/maltese/issues/62) | 5 | [João Pedro]() |  |
+Comunicação entre as partes | permitir envio de mensagens entre fornecedor e entregador | [#69](https://github.com/ES2-UFPI/maltese/issues/69) | 5 | [João Pedro]() |  |
+Dados de usuário | como usuario, logar na plataforma | [#51](https://github.com/ES2-UFPI/maltese/issues/51) | 3 | [Natanael]() |  |
+Dados de usuário | criar tela para o cadastro de usuario | [#53](https://github.com/ES2-UFPI/maltese/issues/53),[#54](https://github.com/ES2-UFPI/maltese/issues/54),[#55](https://github.com/ES2-UFPI/maltese/issues/55),[#56](https://github.com/ES2-UFPI/maltese/issues/56) | 3 | [Alexander]() |  |
 
 ## Avaliação dos Membros
 | Membro | Avaliação de Esforço | Desempenho |
