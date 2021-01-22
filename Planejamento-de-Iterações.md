@@ -180,19 +180,18 @@ Dados de usuário | criar tela para o cadastro de usuario | [#68](https://github
 
 ### Planejado
 
-- Diferenciação de papéis do usuário: quando usuário logar no sistema, ele pode escolher entrar como cliente, entregador ou fornecedor;
-
+- ;
 
 ### Implementado
 
--
+- ;
 
 ## Sprint Retrospective
 
 ### Problemas
 
--
+- ;
 
 ### Ações de Solução
 
--
+- ;
