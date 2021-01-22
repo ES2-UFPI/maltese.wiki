@@ -135,3 +135,66 @@ Dados de usuário | Diferenciação de papeis do usuário dentro do sistema | [#
 ### Ações de Solução
 
 - Realizar reuniões com o intuito de os que sabem ensinarem para os que não sabem, o necessário para poder completar as tarefas proposta para o frontend;
+
+---
+# 3º Iteração
+
+## Informações do sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | 25/01/2021 |
+| Data de Término| 01/02/2021 |
+| Total de Pontos | ? |
+| Duração | 8 dias |
+| Líder | [Natanael Araujo](https://github.com/natannear) |
+
+# Papéis
+| Papel | Nome |
+|:---|:---|
+| Desenvolvedor e Avaliador |[Alexander Victor](https://github.com/alex-oliv)|
+| Desenvolvedor e Avaliador |[João Pedro Patrocinio](https://github.com/jpedrodsp)|
+| Desenvolvedor e Avaliador |[Natanael Araujo](https://github.com/natannear)|
+| Desenvolvedor e Avaliador |[Wenderson Pacheco]()|
+
+## Historia planejada do Sprint
+| Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
+|:---|:---|:---|:--- |:---|:---|
+Pedido | ? | [#61](https://github.com/ES2-UFPI/maltese/issues/61) | 0 | [Wenderson]() |  |
+Pedido | ? | [#66](https://github.com/ES2-UFPI/maltese/issues/66) | 0 | [Wenderson]() |  |
+Pedido | ? | [#67](https://github.com/ES2-UFPI/maltese/issues/67) | 0 | [Wenderson]() |  |
+Pedido | ? | [#68](https://github.com/ES2-UFPI/maltese/issues/68) | 0 | [Alexander]() |  |
+Pedido | ? | [#68](https://github.com/ES2-UFPI/maltese/issues/68) | 0 | [Alexander]() |  |
+Pedido | ? | [#58](https://github.com/ES2-UFPI/maltese/issues/58) | 0 | [Natanael]() |  |
+Pedido | ? | [#62](https://github.com/ES2-UFPI/maltese/issues/62) | 0 | [João Pedro]() |  |
+Pedido | ? | [#69](https://github.com/ES2-UFPI/maltese/issues/69) | 0 | [João Pedro]() |  |
+Dados de usuário | ? | [#52](https://github.com/ES2-UFPI/maltese/issues/52) | 0 | [Natanael]() |  |
+
+## Avaliação dos Membros
+| Membro | Avaliação de Esforço | Desempenho |
+|:---|:---|:---|
+[Alexander Victor]()|  |  |
+[João Pedro Patrocinio]()|  |  |
+[Natanael Araujo]()|  |  |
+[Wenderson Pacheco]()|  |  |
+
+## Sprint Review
+
+### Planejado
+
+- Diferenciação de papéis do usuário: quando usuário logar no sistema, ele pode escolher entrar como cliente, entregador ou fornecedor;
+- Funcionalidades como cliente: poder pesquisar um produto em todas as lojas cadastradas no sistema, poder selecionar produtos para o carrinho, realizar o pedido e confirmar o recebeimento do pedido;
+- Funcionalidades como fornecedor: poder verificar, aceitar e confirmar um pedido e poder gerenciar os produtos;
+- Funcionalidade como entregador, poder aceitar pedidos que já estão prontos;
+
+### Implementado
+
+
+
+## Sprint Retrospective
+
+### Problemas
+
+
+
+### Ações de Solução
+
