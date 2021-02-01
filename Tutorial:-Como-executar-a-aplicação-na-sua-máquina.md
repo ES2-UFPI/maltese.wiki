@@ -5,9 +5,10 @@ Para executar o Maltese App, é necessário realizar algumas etapas.
 ## 1. Instalar as dependências
 - Node.js (>= v10.14.1)
 - NPM (versão com NPX)
-- [Ambiente de Desenvolvimento do React Native](https://reactnative.dev/docs/environment-setup)
+- [Ambiente de Desenvolvimento do React Native](https://reactnative.dev/docs/environment-setup) - não esqueça de verificar as licenças da Google. Boa parte dos erros são informados pelo Gradle.
 
 ## 2. Clonar os projetos
+Clone o Backend e o Frontend, separado em dois repositórios.
 
 ```bash
 # Clonar e executar backend
@@ -18,12 +19,16 @@ git clone https://github.com/ES2-UFPI/malteseApp.git; cd malteseApp
 
 ## 3. Executar as aplicações
 
+Siga os passos a seguir para executar o backend. O backend executa na porta `3333`.
+
 ### 3.1. Maltese Backend
 ```bash
 cd <work_folder>/maltese;
 # Executar o servidor do backend
 npm install ; npm start
 ```
+
+Siga os passos a seguir para executar o frontend. É necessário expor a porta `3333` via ADB.
 
 ### 3.2. Maltese Frontend
 ```bash
@@ -32,4 +37,6 @@ cd <work_folder>/malteseApp;
 npm install ; npx react-native start
 # Enviar a aplicação React Native para o Android
 npx react-native run-android
+# Liberar a porta 3333 via ADB
+adb reverse tcp:3333 tcp:3333
 ```
