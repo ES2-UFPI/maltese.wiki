@@ -195,8 +195,8 @@ Comunicação entre as partes | Permitir envio de mensagens entre fornecedor e e
 
 ### Problemas
 
-- ;
+- Problemas surgiram na implementação do chat;
 
 ### Ações de Solução
 
-- ;
+- implementar uma espécie de armazenamento local, ou trocar a api;
