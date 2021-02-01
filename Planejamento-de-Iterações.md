@@ -189,7 +189,7 @@ Comunicação entre as partes | Permitir envio de mensagens entre fornecedor e e
 
 ### Implementado
 
-- Todas as funcionalidades propostas acima foram implementadas;;
+- A maioria das funcionalidades propostas acima foram implementadas;
 
 ## Sprint Retrospective
 
