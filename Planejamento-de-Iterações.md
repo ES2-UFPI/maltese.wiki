@@ -7,6 +7,7 @@
 | 11/01/2021 | 0.4 | 2° Sprint: Definição | [Alexander Victor](https://github.com/alex-oliv) |
 | 20/01/2021 | 0.5 | 2° Sprint: Avaliação e Review | [Alexander Victor](https://github.com/alex-oliv) |
 | 22/01/2021 | 0.6 | 3° Sprint: Definição | [Natanael Araujo](https://github.com/natannear) |
+| 01/02/2021 | 0.7 | 3° Sprint: Avaliação e Review | [Natanael Araujo](https://github.com/natannear) |
 
 # 1º Iteração
 
@@ -160,14 +161,14 @@ Dados de usuário | Diferenciação de papeis do usuário dentro do sistema | [#
 ## Historia planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Pedido | Como usuário, permitir a verificação do histórico de pedidos | [#81](https://github.com/ES2-UFPI/maltese/issues/81) | 3 | [Wenderson]() | x |
-Pedido | Como cliente, permitir o cancelamento do pedido | [#84](https://github.com/ES2-UFPI/maltese/issues/84) | 3 | [Natanael]() | x |
-Avaliação | Como cliente, permitir a avaliação do pedido | [#83](https://github.com/ES2-UFPI/maltese/issues/83) | 5 | [Wenderson]() | x |
-Pedido | Como cliente, ver detalhes do pedido | [#85](https://github.com/ES2-UFPI/maltese/issues/85) | 3 | [Alexander]() | x |
-Pedido | Como fornecedor, ver detalhes do pedido | [#88](https://github.com/ES2-UFPI/maltese/issues/88) | 3 | [Alexander]() | x |
-Pedido | Como entregador, ver detalhes do pedido | [#89](https://github.com/ES2-UFPI/maltese/issues/89) | 3 | [Alexander]() | x |
-Comunicação entre as partes | Permitir envio de mensagens entre cliente e entregador | [#62](https://github.com/ES2-UFPI/maltese/issues/62) | 5 | [João Pedro]() | x |
-Comunicação entre as partes | Permitir envio de mensagens entre fornecedor e entregador | [#69](https://github.com/ES2-UFPI/maltese/issues/69) | 5 | [João Pedro]() | x |
+Pedido | Como usuário, permitir a verificação do histórico de pedidos | [#81](https://github.com/ES2-UFPI/maltese/issues/81) | 3 | [Wenderson]() | X |
+Pedido | Como cliente, permitir o cancelamento do pedido | [#84](https://github.com/ES2-UFPI/maltese/issues/84) | 3 | [Natanael]() | X |
+Avaliação | Como cliente, permitir a avaliação do pedido | [#83](https://github.com/ES2-UFPI/maltese/issues/83) | 5 | [Wenderson]() | X |
+Pedido | Como cliente, ver detalhes do pedido | [#85](https://github.com/ES2-UFPI/maltese/issues/85) | 3 | [Alexander]() | X |
+Pedido | Como fornecedor, ver detalhes do pedido | [#88](https://github.com/ES2-UFPI/maltese/issues/88) | 3 | [Alexander]() | X |
+Pedido | Como entregador, ver detalhes do pedido | [#89](https://github.com/ES2-UFPI/maltese/issues/89) | 3 | [Alexander]() | X |
+Comunicação entre as partes | Permitir envio de mensagens entre cliente e entregador | [#62](https://github.com/ES2-UFPI/maltese/issues/62) | 5 | [João Pedro]() | X |
+Comunicação entre as partes | Permitir envio de mensagens entre fornecedor e entregador | [#69](https://github.com/ES2-UFPI/maltese/issues/69) | 5 | [João Pedro]() | X |
 
 
 ## Avaliação dos Membros
