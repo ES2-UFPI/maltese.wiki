@@ -7,7 +7,7 @@
 | 11/01/2021 | 0.4 | 2° Sprint: Definição | [Alexander Victor](https://github.com/alex-oliv) |
 | 20/01/2021 | 0.5 | 2° Sprint: Avaliação e Review | [Alexander Victor](https://github.com/alex-oliv) |
 | 22/01/2021 | 0.6 | 3° Sprint: Definição | [Natanael Araujo](https://github.com/natannear) |
-| 01/02/2021 | 0.7 | 3° Sprint: Avaliação e Review | [Natanael Araujo](https://github.com/natannear) |
+| 01/02/2021 | 1.0 | 3° Sprint: Avaliação e Review | [Natanael Araujo](https://github.com/natannear) |
 
 # 1º Iteração
 
