@@ -199,4 +199,4 @@ Comunicação entre as partes | Permitir envio de mensagens entre fornecedor e e
 
 ### Ações de Solução
 
-- implementar uma espécie de armazenamento local, ou trocar a api;
+- implementar uma espécie de armazenamento local, ou trocar a api.
