@@ -14,7 +14,7 @@ Clone o Backend e o Frontend, separado em dois repositórios.
 # Clonar e executar backend
 git clone https://github.com/ES2-UFPI/maltese.git
 # Clonar frontend (mobile app)
-git clone https://github.com/ES2-UFPI/malteseApp.git; cd malteseApp
+git clone https://github.com/ES2-UFPI/malteseApp.git
 ```
 
 ## 3. Executar as aplicações
