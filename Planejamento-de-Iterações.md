@@ -167,8 +167,8 @@ Avaliação | Como cliente, permitir a avaliação do pedido | [#83](https://git
 Pedido | Como cliente, ver detalhes do pedido | [#85](https://github.com/ES2-UFPI/maltese/issues/85) | 3 | [Alexander]() | X |
 Pedido | Como fornecedor, ver detalhes do pedido | [#88](https://github.com/ES2-UFPI/maltese/issues/88) | 3 | [Alexander]() | X |
 Pedido | Como entregador, ver detalhes do pedido | [#89](https://github.com/ES2-UFPI/maltese/issues/89) | 3 | [Alexander]() | X |
-Comunicação entre as partes | Permitir envio de mensagens entre cliente e entregador | [#62](https://github.com/ES2-UFPI/maltese/issues/62) | 5 | [João Pedro]() | X |
-Comunicação entre as partes | Permitir envio de mensagens entre fornecedor e entregador | [#69](https://github.com/ES2-UFPI/maltese/issues/69) | 5 | [João Pedro]() | X |
+Comunicação entre as partes | Permitir envio de mensagens entre cliente e entregador | [#62](https://github.com/ES2-UFPI/maltese/issues/62) | 5 | [João Pedro]() |  |
+Comunicação entre as partes | Permitir envio de mensagens entre fornecedor e entregador | [#69](https://github.com/ES2-UFPI/maltese/issues/69) | 5 | [João Pedro]() |  |
 
 
 ## Avaliação dos Membros
