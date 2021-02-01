@@ -5,7 +5,7 @@ Para executar o Maltese App, é necessário realizar algumas etapas.
 ## 1. Instalar as dependências
 - Node.js (>= v10.14.1)
 - NPM (versão com NPX)
-- [Ambiente de Desenvolvimento do React Native](https://reactnative.dev/docs/environment-setup) - não esqueça de verificar as licenças da Google. Boa parte dos erros são informados pelo Gradle.
+- [Ambiente de Desenvolvimento do React Native](https://reactnative.dev/docs/environment-setup) - não esqueça de verificar se concordou com as licenças da Google. Caso aconteça algo, boa parte dos erros são informados pelo Gradle, junto com uma sugestão de solução.
 
 ## 2. Clonar os projetos
 Clone o Backend e o Frontend, separado em dois repositórios.
